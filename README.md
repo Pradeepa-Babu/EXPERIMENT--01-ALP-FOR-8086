@@ -215,10 +215,12 @@ MOV AX,276DH
 NOT AX
 RET
 ```
+<img width="1832" height="2788" alt="WhatsApp Image 2026-12-03 at 2 34 42 PM" src="https://github.com/user-attachments/assets/0b424649-f880-4438-9a56-8a3e7de5536a" />
+
+<img width="1728" height="2886" alt="WhatsApp Image 2026-12-03 at 2 34 42 PM (1)" src="https://github.com/user-attachments/assets/30957fb4-51f9-49d6-8db7-e6be859a79a7" />
 
 <img width="1754" height="2910" alt="WhatsApp Image 2026-12-03 at 2 34 40 PM" src="https://github.com/user-attachments/assets/b71cda23-909b-497c-a946-b98b96622308" />
-<img width="1728" height="2886" alt="WhatsApp Image 2026-12-03 at 2 34 42 PM (1)" src="https://github.com/user-attachments/assets/30957fb4-51f9-49d6-8db7-e6be859a79a7" />
-<img width="1832" height="2788" alt="WhatsApp Image 2026-12-03 at 2 34 42 PM" src="https://github.com/user-attachments/assets/0b424649-f880-4438-9a56-8a3e7de5536a" />
+
 
 
 ## OUTPUT:
